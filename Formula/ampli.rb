@@ -1,9 +1,9 @@
 class Ampli < Formula
   desc "The Ampli CLI"
   homepage "https://amplitude.com"
-  url "https://github.com/amplitude/homebrew-ampli/releases/download/v1.36.9/ampli-v1.36.9.tar.gz"
-  version "1.36.9"
-  sha256 "b0cd54827d5f63ca195db967455210a65b6913d3da992e55193cac948053a798"
+  url "https://github.com/amplitude/homebrew-ampli/releases/download/v1.36.10/ampli-v1.36.10.tar.gz"
+  version "1.36.10"
+  sha256 "bdbf239a890f9eb2a0564451a7c0389252640c365471f28fe92d78ba0ba8cb92"
   revision 1
 
   depends_on "node@26"
